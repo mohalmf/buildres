@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fbfc870e.css",
+    "main.js": "/static/js/main.c8f2b81a.js",
+    "static/js/206.1c247a8d.chunk.js": "/static/js/206.1c247a8d.chunk.js",
+    "static/media/logo-stjg.png": "/static/media/logo-stjg.d0e30e2ee263a821fad4.png",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.fbfc870e.css",
+    "static/js/main.c8f2b81a.js"
+  ]
+}
